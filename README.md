@@ -1,11 +1,25 @@
 # Usif Zac
 
-I build small things that solve a real problem for the people around me, usually starting from a web page.
+I build small tools that solve problems I run into myself, and I write them up the way I'd want to find them: what it does, how to run it, and what the testing actually showed.
 
-### B-80 — smart access for building 80
+## Testing and QA
 
-A one-button web app that opens our building's front door from a phone. Firebase talks to an ESP32 inside the building, GitHub Pages serves the page.
+| Project | What it is |
+| --- | --- |
+| [api-testing-postman](https://github.com/Gsj0/api-testing-postman) | A Postman collection with automated assertions against the Restful Booker public API. 14 requests, 35 assertions, 0 failures on the last local run, and a GitHub Actions workflow that runs the same suite on every push. |
+| [manual-testing-portfolio](https://github.com/Gsj0/manual-testing-portfolio) | A test plan, 20 executed test cases, 7 defect reports and an exploratory charter, all against the Swag Labs demo storefront. 13 cases passed and 7 failed, and every failure has reproduction steps. |
 
-[Live app](https://gsj0.github.io/B-80/) · [Source](https://github.com/Gsj0/B-80)
+## Other work
 
-The Android wrapper that opens it full screen is in [gate-app](https://github.com/Gsj0/gate-app).
+| Project | What it is |
+| --- | --- |
+| [B-80](https://github.com/Gsj0/B-80) | Smart access dashboard for my building's main door. Opens the entrance from a phone, shows the live door state, keeps an open history in the database, and has a cancel path for a press that should not go through. Running and in daily use. |
+
+## How I test
+
+- Read the value, not the label. A dropdown that says "Price (low to high)" is not a sorted list, and an image that loads is not the right image.
+- Check the arithmetic by hand. Item totals, tax and order totals should add up, and when they do not, that is the bug.
+- Break the required fields on purpose: submit empty, then submit with one field missing at a time.
+- Report what happened, what should have happened, and the shortest set of steps that shows it again.
+
+Every result in the projects above comes from a run I did, with the numbers included.
