@@ -8,6 +8,7 @@ I build small tools that solve problems I run into myself, and I write them up t
 | --- | --- |
 | [api-testing-postman](https://github.com/Gsj0/api-testing-postman) | A Postman collection with automated assertions against the Restful Booker public API. 14 requests, 35 assertions, 0 failures on the last local run, and a GitHub Actions workflow that runs the same suite on every push. |
 | [manual-testing-portfolio](https://github.com/Gsj0/manual-testing-portfolio) | A test plan, 20 executed test cases, 7 defect reports and an exploratory charter, all against the Swag Labs demo storefront. 13 cases passed and 7 failed, and every failure has reproduction steps. |
+| [ui-testing-playwright](https://github.com/Gsj0/ui-testing-playwright) | A Playwright UI regression suite against the Swag Labs storefront: 23 tests over login, catalogue sorting, cart and checkout. 20 pass, and 3 are expected failures that track known defects, so the suite turns red the day one is fixed. GitHub Actions runs it on every push. |
 
 ## Other work
 
