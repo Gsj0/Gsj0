@@ -11,6 +11,7 @@ I build small tools that solve problems I run into myself, and I write them up t
 | [ui-testing-playwright](https://github.com/Gsj0/ui-testing-playwright) | A Playwright UI regression suite against the Swag Labs storefront: 23 tests over login, catalogue sorting, cart and checkout. 20 pass, and 3 are expected failures that track known defects, so the suite turns red the day one is fixed. GitHub Actions runs it on every push. |
 | [api-testing-pytest](https://github.com/Gsj0/api-testing-pytest) | A pytest contract suite against the DummyJSON public API: 31 tests with JSON schema validation, cart arithmetic, auth and negative cases. One test is marked expected-to-fail for unrounded money, and GitHub Actions runs it nightly with a JUnit report. |
 | [load-testing-k6](https://github.com/Gsj0/load-testing-k6) | Four k6 scenarios (smoke, load, stress, spike) with thresholds written into the scripts, run against a small practice API in the repo. Last run: 16,605 requests at 300 virtual users, 0% errors, p95 8.3ms, with the raw output committed. |
+| [api-security-checklist](https://github.com/Gsj0/api-security-checklist) | A defensive OWASP API Top 10 checklist with ten checks that prove each one detects something, run against a deliberately weak lab API on loopback. 10 passed in 1.5s. |
 
 ## Other work
 
