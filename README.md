@@ -13,6 +13,7 @@ I build small tools that solve problems I run into myself, and I write them up t
 | [load-testing-k6](https://github.com/Gsj0/load-testing-k6) | Four k6 scenarios (smoke, load, stress, spike) with thresholds written into the scripts, run against a small practice API in the repo. Last run: 16,605 requests at 300 virtual users, 0% errors, p95 8.3ms, with the raw output committed. |
 | [api-security-checklist](https://github.com/Gsj0/api-security-checklist) | A defensive OWASP API Top 10 checklist with ten checks that prove each one detects something, run against a deliberately weak lab API on loopback. 10 passed in 1.5s. |
 | [accessibility-audit](https://github.com/Gsj0/accessibility-audit) | An accessibility audit of the Swag Labs demo storefront: axe-core on five pages plus manual keyboard checks, a WCAG 2.2 AA checklist, and five findings with evidence. The cart control cannot be reached with a keyboard. |
+| [mobile-testing](https://github.com/Gsj0/mobile-testing) | A mobile testing checklist and test cases: 14 mobile web cases executed on iPhone 12 and Pixel 5 profiles with measured touch targets, plus 10 native cases written and not executed. |
 
 ## Other work
 
