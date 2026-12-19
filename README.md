@@ -14,6 +14,7 @@ I build small tools that solve problems I run into myself, and I write them up t
 | [api-security-checklist](https://github.com/Gsj0/api-security-checklist) | A defensive OWASP API Top 10 checklist with ten checks that prove each one detects something, run against a deliberately weak lab API on loopback. 10 passed in 1.5s. |
 | [accessibility-audit](https://github.com/Gsj0/accessibility-audit) | An accessibility audit of the Swag Labs demo storefront: axe-core on five pages plus manual keyboard checks, a WCAG 2.2 AA checklist, and five findings with evidence. The cart control cannot be reached with a keyboard. |
 | [mobile-testing](https://github.com/Gsj0/mobile-testing) | A mobile testing checklist and test cases: 14 mobile web cases executed on iPhone 12 and Pixel 5 profiles with measured touch targets, plus 10 native cases written and not executed. |
+| [data-driven-api-testing](https://github.com/Gsj0/data-driven-api-testing) | Data-driven API tests with Postman and Newman: one booking request, ten rows of CSV, per-row echo assertions, and a summary of the eight rows the practice API handled differently than asked. |
 
 ## Other work
 
