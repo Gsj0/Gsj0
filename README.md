@@ -15,6 +15,7 @@ I build small tools that solve problems I run into myself, and I write them up t
 | [accessibility-audit](https://github.com/Gsj0/accessibility-audit) | An accessibility audit of the Swag Labs demo storefront: axe-core on five pages plus manual keyboard checks, a WCAG 2.2 AA checklist, and five findings with evidence. The cart control cannot be reached with a keyboard. |
 | [mobile-testing](https://github.com/Gsj0/mobile-testing) | A mobile testing checklist and test cases: 14 mobile web cases executed on iPhone 12 and Pixel 5 profiles with measured touch targets, plus 10 native cases written and not executed. |
 | [data-driven-api-testing](https://github.com/Gsj0/data-driven-api-testing) | Data-driven API tests with Postman and Newman: one booking request, ten rows of CSV, per-row echo assertions, and a summary of the eight rows the practice API handled differently than asked. |
+| [test-data-generator](https://github.com/Gsj0/test-data-generator) | A seeded test data generator with seven invariants over its own output, and the report from the run where three of them caught failures in the generator itself. |
 
 ## Other work
 
