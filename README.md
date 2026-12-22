@@ -17,6 +17,7 @@ I build small tools that solve problems I run into myself, and I write them up t
 | [data-driven-api-testing](https://github.com/Gsj0/data-driven-api-testing) | Data-driven API tests with Postman and Newman: one booking request, ten rows of CSV, per-row echo assertions, and a summary of the eight rows the practice API handled differently than asked. |
 | [test-data-generator](https://github.com/Gsj0/test-data-generator) | A seeded test data generator with seven invariants over its own output, and the report from the run where three of them caught failures in the generator itself. |
 | [regression-test-design](https://github.com/Gsj0/regression-test-design) | Risk-based regression test selection over a 24-test suite, measured against direct-only selection on 14 changes and 49 known failures, with the finding that area-level reachability saturates. |
+| [bug-severity-toolkit](https://github.com/Gsj0/bug-severity-toolkit) | Severity and priority triage for bug reports with a lint for unreproducible ones, nine tests, and the two rules the first model failed: severity is a floor by impact class, priority is never looser than its severity. |
 
 ## Other work
 
