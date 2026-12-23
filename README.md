@@ -18,6 +18,7 @@ I build small tools that solve problems I run into myself, and I write them up t
 | [test-data-generator](https://github.com/Gsj0/test-data-generator) | A seeded test data generator with seven invariants over its own output, and the report from the run where three of them caught failures in the generator itself. |
 | [regression-test-design](https://github.com/Gsj0/regression-test-design) | Risk-based regression test selection over a 24-test suite, measured against direct-only selection on 14 changes and 49 known failures, with the finding that area-level reachability saturates. |
 | [bug-severity-toolkit](https://github.com/Gsj0/bug-severity-toolkit) | Severity and priority triage for bug reports with a lint for unreproducible ones, nine tests, and the two rules the first model failed: severity is a floor by impact class, priority is never looser than its severity. |
+| [exploratory-sessions](https://github.com/Gsj0/exploratory-sessions) | Session-based exploratory testing: six charter sheets with a validator, and a debrief that counts kinds of exploration rather than sessions, naming the areas nobody touched. |
 
 ## Other work
 
