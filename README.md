@@ -20,6 +20,7 @@ I build small tools that solve problems I run into myself, and I write them up t
 | [bug-severity-toolkit](https://github.com/Gsj0/bug-severity-toolkit) | Severity and priority triage for bug reports with a lint for unreproducible ones, nine tests, and the two rules the first model failed: severity is a floor by impact class, priority is never looser than its severity. |
 | [exploratory-sessions](https://github.com/Gsj0/exploratory-sessions) | Session-based exploratory testing: six charter sheets with a validator, and a debrief that counts kinds of exploration rather than sessions, naming the areas nobody touched. |
 | [sql-for-testers](https://github.com/Gsj0/sql-for-testers) | SQL data checks that prove they can fail: eight checks against a database with eight planted defects, and the three wrong versions that missed them. |
+| [gh-actions-test-matrix](https://github.com/Gsj0/gh-actions-test-matrix) | A GitHub Actions test matrix that plans its shards from measured durations, with the numbers showing why the plan bought 3 0x0p+0nd where the startup floor sits. |
 
 ## Other work
 
