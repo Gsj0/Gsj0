@@ -22,6 +22,7 @@ I build small tools that solve problems I run into myself, and I write them up t
 | [sql-for-testers](https://github.com/Gsj0/sql-for-testers) | SQL data checks that prove they can fail: eight checks against a database with eight planted defects, and the three wrong versions that missed them. |
 | [gh-actions-test-matrix](https://github.com/Gsj0/gh-actions-test-matrix) | A GitHub Actions test matrix that plans its shards from measured durations, with the numbers showing why the plan bought 3 0x0p+0nd where the startup floor sits. |
 | [contract-mock-api](https://github.com/Gsj0/contract-mock-api) | A mock API that validates requests against the contract: five broken clients that a lenient mock passed and a strict one caught. |
+| [test-metrics-dashboard](https://github.com/Gsj0/test-metrics-dashboard) | Test metrics from 20 real JUnit runs: pass rate, failures by test, flake detection and runtime share, with the 99.5 0x0p+0t hid both. |
 
 ## Other work
 
