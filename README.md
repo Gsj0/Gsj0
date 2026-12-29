@@ -24,6 +24,7 @@ I build small tools that solve problems I run into myself, and I write them up t
 | [contract-mock-api](https://github.com/Gsj0/contract-mock-api) | A mock API that validates requests against the contract: five broken clients that a lenient mock passed and a strict one caught. |
 | [test-metrics-dashboard](https://github.com/Gsj0/test-metrics-dashboard) | Test metrics from 20 real JUnit runs: pass rate, failures by test, flake detection and runtime share, with the 99.5 0x0p+0t hid both. |
 | [e2e-api-ui](https://github.com/Gsj0/e2e-api-ui) | An end-to-end suite that drives a form flow like a browser (token, cookies, 303) and the bug it found: an API creating two orders from one request. |
+| [qa-portfolio](https://github.com/Gsj0/qa-portfolio) | The index of all 18 QA projects: repo, what each one proves, and the write-up, kept honest by a link checker in CI. |
 
 ## Other work
 
